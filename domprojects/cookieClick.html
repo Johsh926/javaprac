@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test</title>
+</head>
+<body>
+  <button id="cookie-add">Cookie Add</button>
+  <p id="show-counter"></p>
+
+  <script>
+    const myButton = document.getElementById('cookie-add');
+    const counterDisplay = document.getElementById('show-counter');
+    let cookieCounter = 0;
+
+    myButton.addEventListener('click', cookieAdd);
+
+    function cookieAdd(){
+      cookieCounter ++;
+      counterDisplay.innerHTML = cookieCounter;
+    }
+  </script>
+</body>
+</html>

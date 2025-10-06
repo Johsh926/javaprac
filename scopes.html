@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scopes</title>
+</head>
+<body>
+  <script>
+
+    const jaycee = 'ruzlyn kaw'; //global scope
+    console.log(jaycee);
+
+    function scope1(){ //local scope
+      const jaycee = 'kaw';
+      console.log(jaycee);
+    }
+
+    function scope2(){
+      const jaycee = 'ruzlyn';
+      console.log(jaycee);
+    }
+
+    scope1();
+    scope2();
+
+    //even if same ang variable name, ok lang kay local scope mn
+    //cant call other variables in another function
+    //local scope and global scope doesn't conflict
+  </script>
+</body>
+</html>

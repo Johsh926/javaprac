@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test</title>
+</head>
+<body>
+  <button id="js-button" onclick="onClick()">Click Me</button>
+  <p id="js-para"></p>
+
+  <script>
+    function onClick(){
+      alert('Test');
+
+      const para = document.getElementById('js-para');
+
+      para.innerText = 'Test';
+    };
+  </script>
+</body>
+</html>

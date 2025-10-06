@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dom Prac</title>
+</head>
+<body>
+  <button>Hello</button>
+  <button class="js-second-button">Second Button</button>
+
+  <script>
+    /*
+  document.body.innerHTML = 'hello';
+  document.title = 'Good Job'
+  */
+
+ /*console.log(document.title);
+ document.title = 'Changed';
+
+ console.log(document.body);
+ console.log(typeof document.body);
+ console.log(document.body.innerHTML);
+
+ document.body.innerHTML = '<button>Good Job</button>';*/
+
+ console.log(document.querySelector('button')); //gets the first element('button') in the page
+ console.log(document.querySelector('button').innerHTML);
+
+ const secondButton = document.querySelector('.js-second-button').innerHTML; //will get the class selector
+ console.log(secondButton);
+</script>
+
+</body>
+</html>

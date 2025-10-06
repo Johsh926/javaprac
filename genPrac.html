@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>General Practice</title>
+</head>
+<body>
+  <script>
+    function name(fName, lName){
+      const fullName = console.log(`Hello ${fName} ${lName}`);
+
+      return fullName;
+    }
+
+    name('Joshua', 'Porras');
+
+    const list1 = [
+      {name: ['Joshua Porras', 'Marco Polo']},
+      {age: 22},
+      {program: 'IT'}
+    ];
+
+    console.log(list1);
+
+    const amount = {
+      amount1: [21, 32, 12],
+      priceCalc: function priceCalc(amount1){
+        amount1 = Number(amount.amount1);
+        for(let num in amount1){
+          console.log(num += num);
+        }
+      }
+    };
+
+    amount.priceCalc();
+  </script>
+</body>
+</html>

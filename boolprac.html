@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bool prac</title>
+</head>
+<body>
+  
+</body>
+<script>
+  const cartQuantity = 5;
+
+  if(cartQuantity){ //truthy value
+    console.log('There are contents in the cart!');
+  }
+  //ternary operator
+  const result = true ? 'truthy' : 'falsy'; // condition ? condition if true : condition if false 
+                                            //if else statement shortcut
+  const temp = 20;
+  console.log(result)
+  
+  const tempMessage = (temp <= 30 ) ? 'under 30' : 'above 30';
+  console.log(tempMessage);
+  //guard operator
+  const guard = false && 'message'; //if statement shortcut
+  console.log(guard);
+
+  const guard2 = 5 && 'message'; //5 is a truthy value
+  console.log(guard2)
+  // default operator
+  const currency = 'EUR' || 'USD'; //usd is default, and if first is truthy, print eur, otherwise usd
+  console.log(currency);  //if (!condition) shortcut
+
+  const currency2  = undefined || 'USD'; //first value is falsy, so defaults to USD
+  console.log(currency2);
+</script>
+</html>

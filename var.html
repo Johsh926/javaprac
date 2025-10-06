@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+  <button 
+  onclick="cost += 5;
+  tax = (cost * 100 * .1 / 100);
+  totalCost = cost + (tax * 100 / 100);
+  console.log(`Cost of food: $${cost}`)
+  console.log(`Tax (10%): $${tax}`)
+  console.log(`Total Cost: $${totalCost}`)">
+    Coffee  $5
+  </button>
+
+  <button 
+  onclick="cost += 3;
+  tax = (cost * 100 * .1 / 100);
+  totalCost = cost + (tax * 100 / 100);
+  console.log(`Cost of food: $${cost}`)
+  console.log(`Tax (10%): ${tax}`)
+  console.log(`Total Cost: $${totalCost}`)">
+    Bagels  $3
+  </button>
+
+  <button
+  onclick="cost += 9;
+  tax = (cost * 100 * .1 / 100);
+  totalCost = cost + (tax * 100 / 100);
+  console.log(`Cost of food: $${cost}`)
+  console.log(`Tax (10%): ${tax}`)
+  console.log(`Total Cost: $${totalCost}`)">
+    Soup  $9
+  </button>
+
+  <button>
+    +4
+  </button>
+
+  <button> 
+    +5
+  </button>
+
+</body>
+
+<script>
+  let cost = 0;
+  let tax = 0;
+  let totalCost = 0;
+
+  const name = 'Joshua Porras';
+  console.log(`My name is: ${name}`);
+
+</script>
+</html>

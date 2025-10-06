@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YT Sub</title>
+</head>
+<body>
+  <p>Youtube Subscribe Button</p>
+  <button onclick="Subscribe();" class="js-sub-button">Subscribe</button>
+  <script>
+    function Subscribe(){
+    const buttonElement = document.querySelector('.js-sub-button');
+
+    buttonElement.innerText === 'Subscribe' ? buttonElement.innerText = 'Subscribed' : buttonElement.innerText = 'Subscribe'
+    }
+  </script>
+</body>
+</html>

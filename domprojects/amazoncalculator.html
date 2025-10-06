@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Shipping Calculator</title>
+</head>
+<body>
+  <p>Amazon Shipping Calculator</p>
+  <p>Products Under $40 - 10% Shipping Fee</p>
+  <p>Products Over $40 - Free Shipping</p>
+
+  <input class="js-input" placeholder="Cost of Order..." onkeydown="onKey(event);">
+  <button onclick="Calculate()">Calculate</button>
+
+  <p class="js-result"></p>
+  <script>
+    //clicks and keydown are events
+    //onclick and onkeydown are event listeners
+    function Calculate(){
+      const input = Number(document.querySelector('.js-input').value); //makes input a number
+      let result;
+
+     if(input <= 40){
+        result = document.querySelector('.js-result').innerHTML = `$ ` + input * 1.1;
+      } else {
+        result  = document.querySelector('.js-result').innerHTML ='You got free shipping!'; 
+      } 
+    }
+
+    function onKey(event){ //for making the enter key be submit
+      if (event.key === 'Enter'){
+        Calculate();
+      }
+    }
+  </script>
+</body>
+</html>

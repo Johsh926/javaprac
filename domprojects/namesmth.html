@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Name Smth</title>
+</head>
+<body>
+  <div>
+    <input type="text" id="input-field" placeholder="Type Your Name" onkeydown="onKey(event);">
+    <button type="submit" onclick="nameShow();">Submit</button>
+    <p class="name-output"></p>
+  </div>
+
+  <script>  
+    function nameShow(){        
+      const inputField = document.getElementById('input-field').value.trim();
+
+      document.querySelector('.name-output').innerHTML = inputField;
+    }
+
+    function onKey(value){
+      if(event.key === 'Enter'){
+        nameShow();
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RPS</title>
+</head>
+<body>
+  <h3>Rock Paper Scissors</h3>
+
+  <button onclick="playGame('rock');">
+    Rock
+  </button>
+
+  <button onclick="playGame('paper');">
+    Paper
+  </button>
+
+  <button onclick="playGame('scissors');">
+    Scissors
+  </button>
+
+  <p class="js-result"></p>
+  <p class="js-moves"></p>
+  <p class="js-score"></p>
+
+  <button onclick = "
+      scoreBoard.win = 0;
+      scoreBoard.lose = 0;
+      scoreBoard.tie = 0;
+      localStorage.removeItem('scoreBoard');
+      updateScoreElement();">
+    Reset Score
+  </button>
+
+  <p>Times won:</p>
+</body>
+<script src="rps.js">
+</script>
+</html>

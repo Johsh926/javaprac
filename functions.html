@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Functions Prac</title>
+</head>
+<body>
+  
+</body>
+<script>
+  /*function function1 (){
+    console.log('Hello World');
+    console.log(2 +2);
+  }
+
+  function1();*/
+
+  function calculateTax(parameter1){
+    console.log(parameter1 * .1);
+  }
+
+  calculateTax(2000);
+  calculateTax(5000);
+
+  /*function trela(popUp){
+    alert(popUp);
+    console.log(popUp);
+  }
+
+  trela('Hello World');*/
+
+  function nest(cost, currency, taxPercent = 1.2){
+    if (currency === 'JPY'){
+      console.log((cost * 14772 / 100) * taxPercent);
+    } else if (currency === 'PHP'){
+      console.log((cost * 5715 / 100) * taxPercent);
+    } else {
+      console.log((cost) * taxPercent);
+    }
+  }
+
+  nest(5, 'PHP');
+
+</script>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Debug</title>
+</head>
+<body>
+  <script>
+    let userNumber = Number(prompt("Enter a number larger that the computer's: (1-100)"));
+
+    let computerNumber = Math.random() * 100;
+    computerNumber = Math.floor(computerNumber);
+
+    while(computerNumber >= userNumber){
+      alert('Try again!');
+      userNumber = Number(prompt("Your number was lower!"));
+    }
+
+    alert('Your number is bigger!');
+    console.log(computerNumber);
+  </script> 
+</body>
+</html>

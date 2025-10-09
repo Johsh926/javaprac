@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Debugging</title>
+</head>
+<body>
+  <button id="plusOne">+1</button>
+  <button id="plusTwo">+2</button>
+  <button id="resetButton">Reset</button>
+
+  <p id="showCounter"></p>
+
+  <script>
+    const plusOne = document.getElementById('plusOne');
+    const plusTwo = document.getElementById('plusTwo');
+    const resetButton = document.getElementById('resetButton');
+    const showCounter = document.getElementById('showCounter');
+
+    let counterDisplay = 0;
+
+    plusOne.addEventListener('click', numberAddOne);
+    plusTwo.addEventListener('click', numberAddTwo);
+    resetButton.addEventListener('click', numberReset);
+
+    function numberAddOne(){
+      counterDisplay ++;
+      showCounter.innerHTML = counterDisplay;
+    }
+
+    function numberAddTwo(){
+      counterDisplay += 2;
+      showCounter.innerHTML = counterDisplay;
+    }
+
+    function numberReset(){
+      counterDisplay = 0;
+      showCounter.innerHTML = counterDisplay;
+    }
+  </script>
+</body>
+</html>

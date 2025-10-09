@@ -24,36 +24,18 @@
       scoreBoard.win = 0;
       scoreBoard.lose = 0;
       scoreBoard.tie = 0;
-      localStorage.removeItem('scoreBoard');"">
+      localStorage.removeItem('scoreBoard');">
     Reset Score
   </button>
 
-  <p>Times won:</p>
-
 </body>
 <script>
-    /*let scoreBoard = { //scoreboard
-      win: 0,          //if inside a function, it will reset each add
-      lose: 0,
-      tie: 0
-    }*/
 
   let scoreBoard = JSON.parse(localStorage.getItem('score')) ||{
       win: 0,
       lose: 0,
       tie: 0
     }; 
-  //new one, so the scoreboard doesn't reset
-  //making it into an object again so that it can be called in the alert
-  //left side if truthy, right side if falsy
-
-  /*if(!scoreBoard){
-    scoreBoard = {
-      win: 0,
-      lose: 0,
-      tie: 0
-    }
-  }*/
 
   function playGame(playerMove){
     const computerMove =  pickComputerMove();
@@ -95,14 +77,13 @@
     }
 
     const localScore = localStorage.setItem('score',   JSON.stringify(scoreBoard));
-    //making scoreBoard into a string because localStorage can only have strings.
 
     alert(`You picked ${playerMove}. Computer picked ${computerMove}. ${result}.
 Wins: ${scoreBoard.win}, Losses: ${scoreBoard.lose}, Ties: ${scoreBoard.tie}
     `);
   }
 
-   function pickComputerMove(){ //computerMove is being pushed out but is still inside pickComputerMove
+   function pickComputerMove(){ 
     const randomNumber = Math.random();
     let computerMove = '';
 
